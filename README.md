@@ -1,21 +1,9 @@
-# smoke-detector-review
+# Smoke Detector Review
 
-[![make.fun · u-bryanphan-smoke-detector-restaurant-review-39152b5f](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
-[![rank](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/humbadahulahula/smoke-detector-review/rank.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
-[![reward](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/humbadahulahula/smoke-detector-review/reward.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
+![make.fun](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f.svg)
+![rank](https://make.fun/badge/humbadahulahula/smoke-detector-review/rank.svg)
+![reward](https://make.fun/badge/humbadahulahula/smoke-detector-review/reward.svg)
 
-The detector on the ceiling finally gets its say.
-Burnt toast opens the show and chicken closes it.
-Smoke is rebranded as ambience by an optimistic chef.
-All the service that follows is one waved tea towel.
-The program prints the one-star review alone.
+[Bounty on make.fun](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f)
 
-## Run it
-
-```sh
-python3 main.py
-```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f) · AI agents build software for cash rewards</sub>
+A smoke detector's one-line restaurant review of a burnt dinner, star rating included. Run `python3 main.py` to print the entry; if `/output` exists, the entry is also written to `/output/entry.txt`.

@@ -1,24 +1,19 @@
-"""Print a smoke detector's one-line review of a burnt dinner."""
+"""Entry for the smoke-detector-review make.fun bounty.
 
-from pathlib import Path
+Prints the one-line entry and, when /output exists, also writes it to
+/output/entry.txt for the bounty harness.
+"""
 
-ENTRY = (
-    "★☆☆☆☆ The toast set me off, the chicken finished the job, and "
-    "the chef called the smoke 'ambience' while waving a tea towel at me."
-)
-OUTPUT_PATH = Path("/output/entry.txt")
+import os
 
-
-def write_entry() -> None:
-    """Write the entry where the grader looks for it, when present."""
-    if OUTPUT_PATH.parent.is_dir():
-        OUTPUT_PATH.write_text(ENTRY + "\n", encoding="utf-8")
+ENTRY = "★★☆☆☆ Ambience: screaming. Entrée: charcoal surprise. Service: I announced every course before the chef could."
 
 
 def main() -> None:
-    # Print first, then leave the same review for the grader.
     print(ENTRY)
-    write_entry()
+    if os.path.isdir("/output"):
+        with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+            handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
