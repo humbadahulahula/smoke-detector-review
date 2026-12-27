@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/humbadahulahula/smoke-detector-review/rank.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
 [![reward](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/humbadahulahula/smoke-detector-review/reward.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
 
-A kitchen smoke detector reviews the dinner it survived.
-Toast starts the alarm and chicken finishes the disaster.
-The chef rebrands the smoke as ambience.
-A tea towel becomes the evening's only service gesture.
-Running the program prints exactly that one review.
+The detector on the ceiling finally gets its say.
+Burnt toast opens the show and chicken closes it.
+Smoke is rebranded as ambience by an optimistic chef.
+All the service that follows is one waved tea towel.
+The program prints the one-star review alone.
 
 ## Run it
 
